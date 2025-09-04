@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - xPack</title>
+    <link href='https://cdn.boxicons.com/fonts/basic/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.3.3/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.datatables.net/2.3.3/css/dataTables.bootstrap5.css">
+</head>
+<body>
+    <div class="wrapper">
+        <aside id="sidebar">
+            <div class="d-flex justify-content-between p-4">
+                <div class="sidebar-logo">
+                    <span>
+                        <i class='bx  bx-gift logo-gift'  ></i> 
+                    </span>
+                    <a href="">xPack</a>
+                </div>
+                <button class="toggle-btn border-0 ms-2" type="button">
+                    <i id="icon" class='bx  bx-chevrons-right'  ></i>  
+                </button>
+            </div>
+
+            <ul class="sidebar-nav">
+                <li class="sidebar-item">
+                    <a href="index.html" class="sidebar-link">
+                        <i class='bx bx-dashboard-alt  '></i>
+                        <span>Dashboard</span>
+                    </a>
+                </li>
+                <li class="sidebar-item">
+                    <a href="registry.html" class="sidebar-link">
+                        <i class='bx bx-database  '></i>
+                        <span>Registry</span>
+                    </a>
+                </li>
+                <li class="sidebar-item">
+                    <a href="devices.html" class="sidebar-link">
+                        <i class='bx bx-cog  '></i>
+                        <span>Manage Devices</span>
+                    </a>
+                </li>
+                <li class="sidebar-item">
+                    <a href="stats.html" class="sidebar-link">
+                        <i class='bx bx-chart-trend  '></i>
+                        <span>Stats & Analyses</span>
+                    </a>
+                </li>
+                <li class="sidebar-item">
+                    <a href="#" class="sidebar-link">
+                        <i class='bx bx-toggle-left  '></i>
+                        <span>Dark Theme</span>
+                    </a>
+                </li>
+                <li class="sidebar-item">
+                    <a href="#" class="sidebar-link">
+                        <i class='bx bx-history  '></i>
+                        <span>Activity Log</span>
+                    </a>
+                </li>
+            </ul>
+            <div class="sidebar-footer">
+                <a href="" class="sidebar-link">
+                    <i class='bx bx-help-octagon  '></i>
+                    <span>Tech support</span>
+                </a>
+            </div>
+        </aside>
+
+        <div class="main">
+            <nav class="navbar navbar-expand px-4 py-3">
+                <form action="" class="d-none d-sm-inline-block">
+                    <div class="input-group input-group-navbar">
+                        <input type="text" class="form-control border-0 rounded-0 pe-0 focus-ring focus-ring-light" placeholder="Search..." aria-label="Search">
+                        <button class="btn border-0 rounded-0" type="button">
+                            <i class='bxr bx-search  '></i>
+                        </button>
+                    </div>
+                </form>
+                <div class="navbar-collapse collapse">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item dropdown">
+                            <a href="" data-bs-toggle="dropdown" class="nav-icon pe-md-0">
+                                <img src="/images/icons/user.png" alt="avatar" srcset="" class="avatar img-fluid">
+                            </a>
+                            <div class="dropdown-menu dropdown-menu-end rounded-0 border-0 shadow mt-3">
+                                <a href="" class="dropdown-item">
+                                    <i class="bx bx-edit"></i>
+                                    <span>Edit Profile</span>
+                                </a>
+
+                                <a href="" class="dropdown-item">
+                                    <i class='bxr  bx-arrow-out-left-square-half'  ></i> 
+                                    <span>logout</span>
+                                </a>
+                                <div class="dropdown-divider"></div>
+
+                                <a href="" class="dropdown-item">
+                                    <i class='bxr  bx-message-circle-question-mark'  ></i>  
+                                    <span>Help Center</span>
+                                </a>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </nav> 
+
+            <main class="content px-3 py-4">
+                <div class="container-fluid">
+                    <div class="mb-3">
+                        <h3 class="fw-bold fs-4 mb-3">Admin Dashboard</h3>
+                        <ol class="breadcrumb mb-4">
+                            <li class="breadcrumb-item">Dashboard</li>
+                        </ol>
+                    </div>
+
+                    <div class="row ">
+                        <!-- card 1 -->
+                        <div class="col-12 col-md-3">
+                            <div class="card shadow border-0 card-1">
+                                <div class="card-body card-a py-4">
+                                    <h6 class="mb-2 fw-bold">
+                                        Members
+                                    </h6>
+                                    <div class="fw-bold mb-2 d-flex justify-content-between align-items-center">
+                                        <div>$89,1891</div>
+                                        <div class="card-con con-1">
+                                            <i class='bxr  bx-user'  ></i> 
+                                        </div>
+                                    </div>
+                                    <div class="mb-0">
+                                        <span class="badge text-success me-2">
+                                            +9.0%
+                                        </span>
+                                        <span class="fw-bold">
+                                            recorded today
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- card 2 -->
+                        <div class="col-12 col-md-3">
+                            <div class="card shadow border-0 card-2">
+                                <div class="card-body card-b py-4">
+                                    <h6 class="mb-2 fw-bold">
+                                       Visitors
+                                    </h6>
+                                    <div class="fw-bold mb-2 d-flex justify-content-between align-items-center">
+                                        <div>$89,1891</div>
+                                        <div class="card-con con-2">
+                                            <i class='bxr  bx-user'  ></i> 
+                                        </div>
+                                    </div>
+                                    <div class="mb-0">
+                                        <span class="badge text-success me-2">
+                                            +9.0%
+                                        </span>
+                                        <span class="fw-bold">
+                                            recorded today
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- card 3 -->
+                        <div class="col-12 col-md-3">
+                            <div class="card shadow border-0 card-3">
+                                <div class="card-body card-c py-4">
+                                    <h6 class="mb-2 fw-bold">
+                                        Served Packages
+                                    </h6>
+                                    <div class="fw-bold mb-2 d-flex justify-content-between align-items-center">
+                                        <div>$89,1891</div>
+                                        <div class="card-con con-3">
+                                            <i class='bxr  bx-gift'  ></i> 
+                                        </div>
+                                    </div>
+                                    <div class="mb-0">
+                                        <span class="badge text-success me-2">
+                                            +9.0%
+                                        </span>
+                                        <span class="fw-bold">
+                                            recorded today
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- card 4 -->
+                        <div class="col-12 col-md-3">
+                            <div class="card shadow border-0 card-0">
+                                <div class="card-body card-d py-4">
+                                    <h6 class="mb-2 fw-bold">
+                                        Rejected packages
+                                    </h6>
+                                    <div class="fw-bold mb-2 d-flex justify-content-between align-items-center">
+                                        <div>$89,1891</div>
+                                        <div class="card-con con-4">
+                                            <i class='bxr  bx-gift'  ></i> 
+                                        </div>
+                                    </div>
+                                    <div class="mb-0">
+                                        <span class="badge text-success me-2">
+                                            +9.0%
+                                        </span>
+                                        <span class="fw-bold">
+                                            recorded today
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="row">
+                            
+                            <div class="col-12 col-md-7 my-3">
+                                <h3 class="fw-bold fs-4 my-5">Registry Summary</h3>
+                            <div class="card mb-4 border-0 shadow">
+                            <!-- <div class="card-header">
+                                <i class='bxr  bx-table'  ></i> 
+                                    Registry 
+                                </div> -->
+                            <div class="card-body table-responsive">
+                                <table id="example" class="table table-striped tab-siz">
+                                    <thead>
+                                        <tr class="highlight">
+                                            <th>RID</th>
+                                            <th>Name</th>
+                                            <th>Contact</th>
+                                            <th>Family</th>
+                                            <th>Membership</th>
+                                        </tr>
+                                    </thead>
+                                
+                                    <tbody>
+                                        <tr>
+                                            <td>Tiger Nixon</td>
+                                            <td>System Architect</td>
+                                            <td>Edinburgh</td>
+                                            <td>Yes</td>
+                                            <td>
+                                                <p class="mem-baj text-center">Member</p>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>Garrett Winters</td>
+                                            <td>Accountant</td>
+                                            <td>Tokyo</td>
+                                            <td>No</td>
+                                            <td>
+                                                <p class="vis-baj text-center">Visitor</p>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>Ashton Cox</td>
+                                            <td>Junior Technical Author</td>
+                                            <td>San Francisco</td>
+                                            <td>Yes</td>
+                                            <td>
+                                                <p class="mem-baj  text-center">Member</p>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>Cedric Kelly</td>
+                                            <td>Senior Javascript Developer</td>
+                                            <td>Edinburgh</td>
+                                            <td>No</td>
+                                            <td>
+                                                <p class="vis-baj text-center">Visitor</p>
+                                            </td>                                         
+                                        </tr>  
+
+                                        <tr>
+                                            <td>Ashton Cox</td>
+                                            <td>Junior Technical Author</td>
+                                            <td>San Francisco</td>
+                                            <td>Yes</td>
+                                            <td>
+                                                <p class="mem-baj  text-center">Member</p>
+                                            </td>
+                                        </tr>
+
+                                        <tr>
+                                            <td>Cedric Kelly</td>
+                                            <td>Senior Javascript Developer</td>
+                                            <td>Edinburgh</td>
+                                            <td>No</td>
+                                            <td>
+                                                <p class="vis-baj text-center">Visitor</p>
+                                            </td>                                         
+                                        </tr>  
+                                        <tr>
+                                            <td>Ashton Cox</td>
+                                            <td>Junior Technical Author</td>
+                                            <td>San Francisco</td>
+                                            <td>Yes</td>
+                                            <td>
+                                                <p class="mem-baj  text-center">Member</p>
+                                            </td>
+                                        </tr>
+
+                                        <tr>
+                                            <td>Cedric Kelly</td>
+                                            <td>Senior Javascript Developer</td>
+                                            <td>Edinburgh</td>
+                                            <td>No</td>
+                                            <td>
+                                                <p class="vis-baj text-center">Visitor</p>
+                                            </td>                                         
+                                        </tr>  
+                                    </tbody>
+                                </table>
+                            </div>
+                            </div>
+                            </div>
+
+                            <div class="col-12 col-md-5 my-3">
+                                <h3 class="h3 fw-bold fs-4 my-5">
+                                    Reports Overview
+                                </h3>
+                                <div class="card mb-4 border-0 shadow p-2">
+                                    <!-- <div class="card-header">
+                                        <i class='bxr  bx-bar-chart'  ></i> 
+                                        Area Chart
+                                    </div> -->
+                                <div class="card-body"></div><canvas id="bar-chart-grouped" width="800" height="450"></canvas></div>
+                            </div>
+                    </div>
+
+                </div>
+
+            </main>
+            <footer class="footer">
+                <div class="container-fluid">
+                    <div class="row text-body-secondary">
+                        <div class="col-6 text-start d-flex">
+                            <a href="" class="text-body-secondary text-decoration-none">
+                                <strong>xPack</strong>
+                            </a>
+
+                            <p class="mx-2">|</p>
+
+                            <span class="d-block"><p class="text-center">a product of mHrTech</p></span>
+                        </div>
+
+                         <div class="col-6 text-end text-body-secondary d-none d-md-block">
+
+                           <ul class="list-inline mb-0">
+                                <li class="list-inline-item">
+                                    <a href="" class="text-body-secondary">Contact</a>
+                                </li>
+
+                                <li class="list-inline-item">
+                                    <a href="" class="text-body-secondary">About</a>
+                                </li>
+
+                                <li class="list-inline-item">
+                                    <a href="" class="text-body-secondary">Terms & Conditions</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+
+        </div>
+    </div>
+
+
+
+
+
+
+     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/jquery.min.js"></script>
+    <script src="js/scripts.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.datatables.net/2.3.3/js/dataTables.js"></script>
+    <script src="https://cdn.datatables.net/2.3.3/js/dataTables.bootstrap5.js"></script>  
+   
+        
+    <script>
+        new DataTable('#example',{ lengthMenu: [5, 10, 25, 50, -1]});
+    </script>
+
+
+</body>
+</html>
