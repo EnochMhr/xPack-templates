@@ -14,6 +14,7 @@
     --side-color: #7B003F;
     --bg-color:#fff;
     --trans-btn: all 0.4 ease;
+    --btn-Shadow:  rgba(17, 12, 46, 0.15) 0px 48px 100px 0px;
 }
 
 @keyframes fadeIn{
@@ -112,7 +113,7 @@ a.sidebar-link{
     color: #fff;
     display: block;
     white-space: nowrap;
-    font-weight: 700;
+    font-weight: 300;
     border-left: 3px solid transparent;
     text-decoration: none;
 }
@@ -195,11 +196,25 @@ a.sidebar-link:hover{
     border: none;
     border-radius: 6px; 
     transition: var(--trans-btn);
-    box-shadow: rgba(17, 12, 46, 0.15) 0px 48px 100px 0px;;
+    box-shadow: var(--btn-Shadow);
     
 
     &:hover{
         background-color: #660638 ;
+    }
+}
+
+.gen-button{
+    width: 124px;
+    padding: 6px;
+    background-color: #e79d26;
+    margin-top: 5px;
+    border-radius: 8px;
+    
+    &:hover{
+      cursor: pointer;
+      background-color: #e48d01;
+      transition: var(--trans);
     }
 }
 
@@ -251,6 +266,14 @@ a.sidebar-link:hover{
     margin-bottom: .25rem;
 }
 
+/* .cards-animation{
+    transition: var(--transition);
+
+    &:hover{
+     transform: scale(1.03);
+
+    }
+} */
 .card-con{
     width: 2.5em;
     height: 2.5em;
